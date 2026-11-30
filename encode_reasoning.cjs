@@ -1,0 +1,1 @@
+const {encode,decode}=require('./prepare.cjs');const fs=require('fs');const obj=JSON.parse(fs.readFileSync(0,'utf8'));for(const rows of Object.values(obj))for(const r of rows){r.x=encode(r.prompt).ids.slice(0,-1);r.y=encode(r.answer).ids.slice(1);if(decode([...r.x,...r.y])!==r.prompt+r.answer||r.x.length+r.y.length>257)throw Error('encoding');}console.log(JSON.stringify(obj));

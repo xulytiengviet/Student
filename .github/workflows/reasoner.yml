@@ -1,0 +1,21 @@
+name: Reasoner verifier smoke
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install numpy
+      - run: node --check encode_reasoning.cjs
+      - run: python -m unittest test_reasoner -v
+      - run: python -m py_compile reasoner.py resume_qat.py verified_reasoner.py

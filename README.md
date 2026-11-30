@@ -22,3 +22,6 @@ node prepare.cjs /path/to/sentences_12k_metadata.jsonl
 python train.py --steps 90 --qat-steps 30 --batch 8
 ```
 Conservative literal policy: ASCII words, abbreviations, mixed case, URLs and failed round-trips stay literal; eligible lowercase Vietnamese syllables use CVNSS. Language identification is heuristic, not a guarantee for accented foreign words; PROTECTED_TERMS JSON array overrides. No private converter or original corpus included.
+
+## Reasoner v0.2
+See [REASONER.md](REASONER.md) for verified predicate SFT, measured results, limitations and typed IR CLI. Research checkpoint, not general reasoning Stable.
