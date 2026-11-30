@@ -1,0 +1,33 @@
+{
+  "protocol": "one synthetic corrupted lowercase accented syllable per held-out sentence; gold left prefix; oracle target span; train-only candidates, top 16 by count; not end-to-end; no foreign-language detection measured",
+  "split_counts": {
+    "test": 794,
+    "dev": 1120,
+    "train": 1382
+  },
+  "seed": 2026,
+  "tasks": {
+    "accent": {
+      "n": 200,
+      "candidate_contains_gold": 187,
+      "frequency_correct": 143,
+      "no_candidates": 4,
+      "ambiguous": 160,
+      "fp32_correct": 106,
+      "fp32_rank_ms_per_case": 2.7584246849983174,
+      "trit_correct": 112,
+      "trit_rank_ms_per_case": 2.250263720000021
+    },
+    "deletion": {
+      "n": 200,
+      "candidate_contains_gold": 186,
+      "frequency_correct": 140,
+      "no_candidates": 5,
+      "ambiguous": 137,
+      "fp32_correct": 94,
+      "fp32_rank_ms_per_case": 2.653160499999103,
+      "trit_correct": 97,
+      "trit_rank_ms_per_case": 2.3597193449995757
+    }
+  }
+}

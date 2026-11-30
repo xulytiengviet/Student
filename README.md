@@ -25,3 +25,6 @@ Conservative literal policy: ASCII words, abbreviations, mixed case, URLs and fa
 
 ## Reasoner v0.2
 See [REASONER.md](REASONER.md) for verified predicate SFT, measured results, limitations and typed IR CLI. Research checkpoint, not general reasoning Stable.
+
+## Vietnamese specialist / model site
+[Student website](https://xulytiengviet.github.io/Student/) · [Vietnamese tasks and benchmark](VIETNAMESE_TASKS.md). Existing v0.2 checkpoint diagnostic: frequency baseline wins; no end-to-end restoration or spell correction claims. Direct B27-G2P demo bypasses model inference. No new weights trained or published.

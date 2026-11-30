@@ -1,0 +1,16 @@
+name: Student site check
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check assets/site.mjs
+      - run: python -m py_compile benchmark_vietnamese.py
+      - run: python -m json.tool reports/vietnamese-diagnostic.json > /dev/null
+      - run: test -f index.html && test -f assets/site.css && test -f .nojekyll
