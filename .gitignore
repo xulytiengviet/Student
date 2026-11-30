@@ -1,0 +1,9 @@
+private/
+data/
+artifacts/
+*.pt
+*.npz
+*.bin
+*.jsonl
+__pycache__/
+.venv/

@@ -1,0 +1,64 @@
+{
+  "parameters": 396960,
+  "context": 256,
+  "vocab": 286,
+  "device": "cpu",
+  "seed": 42,
+  "steps": 90,
+  "qat_steps": 30,
+  "batch": 8,
+  "data_audit": {
+    "total": 12000,
+    "excluded": 8704,
+    "duplicates": 0,
+    "converted": 47113,
+    "literal": 23970,
+    "splits": {
+      "test": {
+        "rows": 794,
+        "tokens": 61696
+      },
+      "dev": {
+        "rows": 1120,
+        "tokens": 143614
+      },
+      "train": {
+        "rows": 1382,
+        "tokens": 110416
+      }
+    },
+    "converter_sha256": "8137cdf0949444f5e7cec215befc9391d768701c9dafc5f93adcf3d0e58ba708",
+    "input_sha256": "41cdc189ae657b9e5475550be6b4a1683cd9b178b10dca211f1425e0e47f53f2"
+  },
+  "initial_dev": {
+    "nll": 5.632706982262191,
+    "perplexity": 279.4174729480823,
+    "target_tokens": 142494
+  },
+  "fp32": {
+    "dev": {
+      "nll": 3.306392379213116,
+      "perplexity": 27.286508317605147,
+      "target_tokens": 142494
+    },
+    "test": {
+      "nll": 3.2493459731541043,
+      "perplexity": 25.77347785724345,
+      "target_tokens": 60902
+    }
+  },
+  "trit": {
+    "dev": {
+      "nll": 3.2304080635083756,
+      "perplexity": 25.289974781494806,
+      "target_tokens": 142494
+    },
+    "test": {
+      "nll": 3.1742908945929527,
+      "perplexity": 23.909859245178524,
+      "target_tokens": 60902
+    }
+  },
+  "trit_payload_bytes": 280408,
+  "seconds": 10.337770223617554
+}
