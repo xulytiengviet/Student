@@ -34,3 +34,6 @@ See [REASONER.md](REASONER.md) for verified predicate SFT, measured results, lim
 
 ## Vietnamese specialist / model site
 [Student website](https://xulytiengviet.github.io/Student/) · [Vietnamese tasks and benchmark](VIETNAMESE_TASKS.md). Existing v0.2 checkpoint diagnostic: frequency baseline wins; no end-to-end restoration or spell correction claims. Direct B27-G2P demo bypasses model inference. No new weights trained or published.
+
+## Student Nano / ESP32-S3 experimental port
+[Firmware and Vietnamese instructions](https://github.com/xulytiengviet/vLLM-ESP32-S3/tree/main/student-nano): 396K, context 256, 16-bit IDs, flash-resident ternary weights, INT4 KV-cache, local WiFi. Host fixture passes; hardware build and 384 KiB system budget / 9.33–20 token/s pending validation. Authorized local weights only; no proprietary converter on device.
