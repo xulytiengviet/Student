@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "name": "Student",
+    "full_name": "Vietnamese Tiny Language Processor",
+    "acronym": "VTLP",
+    "maintainer": "Long Ngo",
+    "architecture": "neural-symbolic",
+    "charter_date": "2026-12-01"
+  },
+  "checkpoint": {
+    "version": "0.2",
+    "status": "research",
+    "parameters": 396960,
+    "context_tokens": 256,
+    "vocab_size": 286,
+    "core_symbols": 27,
+    "byte_ids": 256,
+    "control_ids": 3,
+    "precision": [
+      "FP32",
+      "scaled ternary QAT"
+    ],
+    "fp32_payload_bytes": 1587840,
+    "trit_hybrid_payload_bytes": 280408
+  },
+  "constraints": {
+    "max_parameters_exclusive": 500000,
+    "context_tokens": 256,
+    "protected_spans": "exact byte copy for explicitly designated spans (release gate)",
+    "unknown_policy": "retain original and abstain",
+    "converter": "5.0.0-audit-safe; authorized local dependency only"
+  },
+  "capabilities": {
+    "implemented": [
+      "Base27 core mapping",
+      "hybrid codec adapter",
+      "FP32/Trit training and portable loader",
+      "typed predicate verifier",
+      "diagnostic candidate scoring",
+      "browser B27-G2P lookup demo"
+    ],
+    "planned": [
+      "task-specific restoration ranker",
+      "spelling correction with no-edit",
+      "contextual CVNSS disambiguation",
+      "complete protected span router",
+      "typed normalization API",
+      "Nôm integration",
+      "native Trit/WASM/MCU runtime",
+      "signal and transport adapters"
+    ]
+  },
+  "release_targets": {
+    "restoration_word_accuracy_min": 0.95,
+    "correction_precision_min": 0.95,
+    "protected_span_exact_min": 1,
+    "report_recall_coverage": true,
+    "exceed_frequency_baseline_test_and_ood": true,
+    "independent_per": true,
+    "measure_latency_ram_energy": true,
+    "rights_clearance": true
+  },
+  "evidence": [
+    "reports/pilot-metrics.json",
+    "reports/reasoning-v0.2.json",
+    "reports/vietnamese-diagnostic.json"
+  ],
+  "integrations": {
+    "nom": {
+      "url": "https://xulytiengviet.github.io/chukhongdau/",
+      "status": "planned_adapter"
+    },
+    "g2p": {
+      "url": "https://xulytiengviet.github.io/B27-G2P/",
+      "status": "browser_lookup_demo"
+    },
+    "qrtransfer": {
+      "url": "https://github.com/xulytiengviet/QRtransfer",
+      "status": "planned_downstream"
+    }
+  },
+  "license": {
+    "student_code": "MIT",
+    "converter": "proprietary; excluded",
+    "weights": "rights review pending",
+    "corpus": "UD CC BY-SA 4.0; VCor and 50K pending"
+  }
+}

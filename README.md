@@ -1,4 +1,10 @@
-# Student-CVNSS4.0
+# Student — Vietnamese Tiny Language Processor (VTLP)
+
+**Bộ xử lý ngôn ngữ tiếng Việt siêu nhẹ neural-symbolic**, chuyên chuẩn hóa chữ viết, lựa chọn CVNSS4.0 theo ngữ cảnh, kết nối ngữ âm, IoT và truyền thông Base27/Trit. Tiny Reasoning Model v0.2 is the current research checkpoint, not a production-ready processor.
+
+[Website](https://xulytiengviet.github.io/Student/) · [Long-term architecture](VISION.md) · [Machine-readable contract](vtlp-contract.json) · [Model card](MODEL_CARD.md)
+
+Symbolic-first, neural when needed, protected literal spans, explicit abstention, local-first. Unambiguous verified CVNSS input may bypass the neural model and use B27-G2P directly. The complete normalization router, task-specific ranker, native Trit runtime and IoT/transport adapters are roadmap items, not implemented capabilities.
 
 Research prototype — Long Ngo. 396,960 trainable parameters, context 256, Base27+ tokenizer (27 core symbols, 256 literal byte IDs, BOS/EOS/PAD), FP32 baseline and ternary QAT (scaled -1/0/+1 linear matrices, FP32 embeddings/norms). Not a general reasoning model.
 

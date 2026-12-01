@@ -14,3 +14,5 @@ jobs:
       - run: python -m py_compile benchmark_vietnamese.py
       - run: python -m json.tool reports/vietnamese-diagnostic.json > /dev/null
       - run: test -f index.html && test -f assets/site.css && test -f .nojekyll
+      - run: python -m json.tool vtlp-contract.json > /dev/null
+      - run: python -m unittest test_vtlp_contract -v

@@ -1,4 +1,6 @@
-# Vietnamese specialist roadmap / v0.2 diagnostic
+# VTLP — Vietnamese specialist roadmap / v0.2 diagnostic
+
+Long-term architecture and release gates: [VISION.md](VISION.md). The current checkpoint and all measurements below are unchanged by the positioning update.
 See https://xulytiengviet.github.io/Student/ . Student is NOT yet trained for accent restoration or spell correction. Diagnostic on existing Reasoner checkpoint: 200 targets each, test-only gold left prefix and oracle location, candidates from train only; results in reports/vietnamese-diagnostic.json. Frequency 143/200 and 140/200, FP32 106/200 and 94/200, Trit 112/200 and 97/200. Baseline wins. No end-to-end results or protected-span generation guarantees. Do not ship neural ranker as default. Reproduce: with authorized converter and recovered licensed metadata, run python benchmark_vietnamese.py sentences_12k_metadata.jsonl --root /path/to/reasoner-v0.2/artifacts .
 ## Routing
 1. Explicit protected literal spans (abbreviations, foreign, code, names, URL, numbers), preserve exact bytes. Never infer language from ASCII alone.
